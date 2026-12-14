@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated on every run (the sample photo and corners are kept)
+captures/*
+!captures/camera_capture.png
+!captures/camera_capture_corners.json

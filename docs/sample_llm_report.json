@@ -1,0 +1,41 @@
+{
+  "moves": [
+    "R",
+    "R",
+    "R",
+    "U",
+    "U",
+    "U",
+    "U",
+    "U",
+    "R",
+    "R",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "D",
+    "R",
+    "R",
+    "U",
+    "U",
+    "U",
+    "U",
+    "R"
+  ],
+  "summary": "The path begins at cell (6,1) by moving right for three steps, then ascends for five steps. It then turns right for two steps, followed by a long descent for seven steps. The journey concludes by moving right twice, then up for four steps, and finally right one last time to reach the destination at (4,9).",
+  "valid": true,
+  "maze_rows": 11,
+  "maze_cols": 12,
+  "start_cell": {
+    "row": 6,
+    "col": 1
+  },
+  "end_cell": {
+    "row": 4,
+    "col": 9
+  },
+  "path_length_cells": 25
+}
